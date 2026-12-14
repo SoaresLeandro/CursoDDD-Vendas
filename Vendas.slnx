@@ -1,6 +1,8 @@
 <Solution>
   <Folder Name="/src/">
-    <Project Path="Vendas.Domain/Vendas.Domain.csproj" Id="97b83061-67d6-4cf2-8731-00e998a26b39" />
+    <Project Path="../../../../../../../../Leandro/Lab/Macoratti/CursoDDD/Vendas/Vendas.Domain/Vendas.Domain.csproj" Id="97b83061-67d6-4cf2-8731-00e998a26b39" />
   </Folder>
-  <Folder Name="/tests/" />
+  <Folder Name="/tests/">
+    <Project Path="../../../../../../../../Leandro/Lab/Macoratti/CursoDDD/Vendas/Vendas.Domain.Tests/Vendas.Domain.Tests.csproj" Id="40a9ca3e-5f3a-43ec-9a3e-477f50be0152" />
+  </Folder>
 </Solution>

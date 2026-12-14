@@ -1,10 +1,11 @@
 {
   "version": 2,
-  "dgSpecHash": "a+KGB6RAN0o=",
+  "dgSpecHash": "9b8YxL1hwtQ=",
   "success": true,
   "projectFilePath": "C:\\Leandro\\Lab\\Macoratti\\CursoDDD\\Vendas\\Vendas.Domain.Tests\\Vendas.Domain.Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\lsilva\\.nuget\\packages\\coverlet.collector\\6.0.4\\coverlet.collector.6.0.4.nupkg.sha512",
+    "C:\\Users\\lsilva\\.nuget\\packages\\fluentassertions\\8.11.0\\fluentassertions.8.11.0.nupkg.sha512",
     "C:\\Users\\lsilva\\.nuget\\packages\\microsoft.codecoverage\\17.14.1\\microsoft.codecoverage.17.14.1.nupkg.sha512",
     "C:\\Users\\lsilva\\.nuget\\packages\\microsoft.net.test.sdk\\17.14.1\\microsoft.net.test.sdk.17.14.1.nupkg.sha512",
     "C:\\Users\\lsilva\\.nuget\\packages\\microsoft.testplatform.objectmodel\\17.14.1\\microsoft.testplatform.objectmodel.17.14.1.nupkg.sha512",
