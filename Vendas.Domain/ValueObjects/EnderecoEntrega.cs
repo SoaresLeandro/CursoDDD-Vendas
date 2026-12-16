@@ -19,17 +19,17 @@ public class EnderecoEntrega : ValueObject
     public EnderecoEntrega(string cep, string logradouro, string complemento, string bairro, 
                            string estado, string cidade, string pais)
     {
-        Guard.AgainstNullOrWhiteSpace(cep, nameof(Cep));
-        Guard.AgainstNullOrWhiteSpace(logradouro, nameof(Logradouro));
-        Guard.AgainstNullOrWhiteSpace(bairro, nameof(Bairro));
-        Guard.AgainstNullOrWhiteSpace(estado, nameof(Estado));
-        Guard.AgainstNullOrWhiteSpace(cidade, nameof(Cidade));
-        Guard.AgainstNullOrWhiteSpace(pais, nameof(Pais));
+        Guard.AgainstNullOrWhiteSpace(cep, nameof(Cep), null);
+        Guard.AgainstNullOrWhiteSpace(logradouro, nameof(Logradouro), null);
+        Guard.AgainstNullOrWhiteSpace(bairro, nameof(Bairro), null);
+        Guard.AgainstNullOrWhiteSpace(estado, nameof(Estado), null);
+        Guard.AgainstNullOrWhiteSpace(cidade, nameof(Cidade), null);
+        Guard.AgainstNullOrWhiteSpace(pais, nameof(Pais), null);
 
-        if (!Regex.IsMatch(cep, @"^\d{5}-?\d{3}$"))
+        if (!Regex.IsMatch(cep ?? "", @"^\d{5}-\d{3}$"))
             throw new DomainException("CEP inválido. Deve ser no formato 00000-000");
 
-        Cep = cep;
+        Cep = cep!;
         Logradouro = logradouro;
         Complemento = complemento;
         Bairro = bairro;
@@ -55,6 +55,6 @@ public class EnderecoEntrega : ValueObject
         yield return Pais;
     }
 
-    public string FormatarCompleto() =>
+    public string FormatarEndereco() =>
         $"{Logradouro}, {Complemento} - {Bairro}, {Cidade} - {Estado}, {Pais} - CEP: {Cep}";
 }

@@ -1,0 +1,13 @@
+C:\Leandro\Lab\Macoratti\CursoDDD\Vendas\Vendas.Domain\bin\Debug\net10.0\Vendas.Domain.deps.json
+C:\Leandro\Lab\Macoratti\CursoDDD\Vendas\Vendas.Domain\bin\Debug\net10.0\Vendas.Domain.dll
+C:\Leandro\Lab\Macoratti\CursoDDD\Vendas\Vendas.Domain\bin\Debug\net10.0\Vendas.Domain.pdb
+C:\Leandro\Lab\Macoratti\CursoDDD\Vendas\Vendas.Domain\obj\Debug\net10.0\Vendas.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Leandro\Lab\Macoratti\CursoDDD\Vendas\Vendas.Domain\obj\Debug\net10.0\Vendas.Domain.AssemblyInfoInputs.cache
+C:\Leandro\Lab\Macoratti\CursoDDD\Vendas\Vendas.Domain\obj\Debug\net10.0\Vendas.Domain.AssemblyInfo.cs
+C:\Leandro\Lab\Macoratti\CursoDDD\Vendas\Vendas.Domain\obj\Debug\net10.0\Vendas.Domain.csproj.CoreCompileInputs.cache
+C:\Leandro\Lab\Macoratti\CursoDDD\Vendas\Vendas.Domain\obj\Debug\net10.0\Vendas.Domain.sourcelink.json
+C:\Leandro\Lab\Macoratti\CursoDDD\Vendas\Vendas.Domain\obj\Debug\net10.0\Vendas.Domain.dll
+C:\Leandro\Lab\Macoratti\CursoDDD\Vendas\Vendas.Domain\obj\Debug\net10.0\refint\Vendas.Domain.dll
+C:\Leandro\Lab\Macoratti\CursoDDD\Vendas\Vendas.Domain\obj\Debug\net10.0\Vendas.Domain.pdb
+C:\Leandro\Lab\Macoratti\CursoDDD\Vendas\Vendas.Domain\obj\Debug\net10.0\ref\Vendas.Domain.dll
+C:\Leandro\Lab\Macoratti\CursoDDD\Vendas\Vendas.Domain\obj\Debug\net10.0\Vendas.D.833BAD05.Up2Date
