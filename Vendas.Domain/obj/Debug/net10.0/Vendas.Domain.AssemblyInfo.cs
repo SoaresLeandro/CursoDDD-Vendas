@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Vendas.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dd5d6b00237832475e33042e6012e231510186c5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1ff2ef9b8ecf00bb2465a7815c7c004a9a965d12")]
 [assembly: System.Reflection.AssemblyProductAttribute("Vendas.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Vendas.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
